@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wm/videothek-loesungswege",
+  "version": "1.3.7",
+  "title": "Videothek Beispiel-Lösungswege",
+  "category": "widgets",
+  "icon": "video-alt3",
+  "description": "Zeigt die acht eingebauten Beispiel-Lösungswege mit Leichter-Sprache-Zusammenfassung.",
+  "keywords": [
+    "videothek",
+    "loesungswege",
+    "pflege",
+    "beispiele"
+  ],
+  "textdomain": "wm-social-care-accessibility-hub",
+  "editorScript": "wm-social-care-blocks-editor",
+  "attributes": {},
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ]
+  }
+}
